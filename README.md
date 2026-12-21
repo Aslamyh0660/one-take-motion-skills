@@ -1,0 +1,51 @@
+# One-Take Portal Motion · Channel Skills
+
+> **The camera never cuts. Every world is born inside a detail of the last one.**
+
+![preview](docs/preview.jpg)
+
+A complete, agent-readable production kit for a Persian-language tech/AI explainer YouTube channel: one bold motion-graphics system plus every step from topic to analytics. Give this repo to any AI agent (Claude Code, Codex, Cursor, Hark…) and it can direct and build the whole video.
+
+**مجموعه اسکیل کامل چنل:** یک سبک موشن‌گرافی «یک‌برداشت پورتالی» (دوربین هیچ‌وقت کات نمی‌زند و هر صحنه از دلِ یک جزئیاتِ صحنه قبل زاده می‌شود) به‌اضافه همه مراحل ساخت ویدیو، از انتخاب موضوع تا تحلیل آمار.
+
+---
+
+## What's inside
+
+| Path | What it does |
+|---|---|
+| [`SKILL.md`](SKILL.md) | **One-Take Portal Motion** — the directing system: 6 laws, world sheet, colour script, 12 portal types, 30+ world techniques, code kit, sync rules, sound, QA |
+| [`examples/OneTake.tsx`](examples/OneTake.tsx) | Reference film (Remotion): Japan × AI, 61.7 s, 9 worlds, synced word-by-word to the narration |
+| [`CHANNEL.md`](CHANNEL.md) | Channel profile: audience, tone, visual identity, fixed rules |
+| [`skills/topic-ideas`](skills/topic-ideas/SKILL.md) | Find and score video topics |
+| [`skills/narration-script`](skills/narration-script/SKILL.md) | Write the Persian narration (with visual beats for the portals) |
+| [`skills/voice-audio-prep`](skills/voice-audio-prep/SKILL.md) | Clean the voice, get word timestamps |
+| [`skills/music-sfx`](skills/music-sfx/SKILL.md) | Music bed and SFX palette |
+| [`skills/thumbnail`](skills/thumbnail/SKILL.md) | Thumbnail design rules |
+| [`skills/title-description`](skills/title-description/SKILL.md) | Titles, descriptions, tags |
+| [`skills/upload-publishing`](skills/upload-publishing/SKILL.md) | Private upload → approval → publish |
+| [`skills/analytics-review`](skills/analytics-review/SKILL.md) | Weekly CTR / retention review |
+
+## Pipeline
+
+```
+topic-ideas → narration-script → voice-audio-prep → SKILL.md (One-Take motion) → music-sfx
+           → thumbnail → title-description → upload-publishing → analytics-review
+```
+
+## Run the example
+
+```bash
+npm i remotion @remotion/cli react react-dom
+# put the voice at public/jp_voice.wav, a music bed at public/reel_bed.wav,
+# SFX mp3s at public/reelcn/sfx/, fonts Vazirmatn + Inter loaded in Root.tsx
+npx remotion render OneTake out/onetake.mp4 --concurrency=2
+```
+
+## Fixed channel rules (short)
+
+- Shapes carry the story; on-screen text is only short labels.
+- Persian text: Vazirmatn. Latin names and numbers: Inter, Latin digits.
+- No channel logo in videos, no letterbox bars.
+- Music calm, about −22 dB under the voice.
+- Every upload is private first; publishing only after approval.
