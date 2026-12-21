@@ -14,8 +14,8 @@ A complete, agent-readable production kit for a Persian-language tech/AI explain
 
 | Path | What it does |
 |---|---|
-| [`SKILL.md`](SKILL.md) | **One-Take Portal Motion** — the directing system: 6 laws, world sheet, colour script, 12 portal types, 30+ world techniques, code kit, sync rules, sound, QA |
-| [`examples/OneTake.tsx`](examples/OneTake.tsx) | Reference film (Remotion): Japan × AI, 61.7 s, 9 worlds, synced word-by-word to the narration |
+| [`SKILL.md`](SKILL.md) | **One-Take Portal Motion** — the style DNA only (laws, never-repeat rules, real logos, sync, sound, code kit, QA). All ideas are left to the AI |
+| [`examples/OneTake.tsx`](examples/OneTake.tsx) | One past film, kept only as a technical code example; its ideas are not to be reused |
 | [`references/`](references/) | Six launch-film clips as visual mood examples only (not templates) |
 | [`CHANNEL.md`](CHANNEL.md) | Channel profile: audience, tone, visual identity, fixed rules |
 | [`skills/topic-ideas`](skills/topic-ideas/SKILL.md) | Find and score video topics |
