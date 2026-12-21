@@ -1,6 +1,6 @@
 # Visual references (mood only)
 
-Six short launch-film clips Hossein picked as **visual examples of the feeling** this style should have. They are not templates: study the energy, timing, materials and transitions, then invent your own. Never copy a shot, layout or sequence from them.
+Six short launch-film clips Hossein picked as **visual examples of the feeling** this style should have. They are not templates. Do not open them while inventing ideas (see the Originality protocol in `/SKILL.md`, section D); look at them only afterwards, to check pace and polish. Never copy a shot, layout, motif or sequence from them, and never combine several of them into a film.
 
 | File | What to notice |
 |---|---|
