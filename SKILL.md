@@ -28,7 +28,7 @@ Signature traits:
 - **Precision timing**: events hit the word, not near it.
 - **Wit**: at least one visual joke or surprise per film (the dial reading "1.30s", the AI dots fleeing the red ball).
 
-Reference films it descends from (study, never copy): Opal app launch (glowing outlined pills, score brackets), Gemini 3 (particle numbers, prompt bar, analyzing glow), Raycast iOS (chip walls, dark-red mood), Gojek (big colour swipes, light stage), Claude "MOTION" (cube fields, red ball, bento grid), Apple-style feature promos (chat bubbles, morphing words).
+Visual references: the six clips in `references/` (see its README) are mood examples only: watch them to feel the energy, then invent. Reference films it descends from (study, never copy): Opal app launch (glowing outlined pills, score brackets), Gemini 3 (particle numbers, prompt bar, analyzing glow), Raycast iOS (chip walls, dark-red mood), Gojek (big colour swipes, light stage), Claude "MOTION" (cube fields, red ball, bento grid), Apple-style feature promos (chat bubbles, morphing words).
 
 
 ## B · Creativity is open
