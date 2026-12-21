@@ -79,5 +79,5 @@ Red only for danger or a downtrend when it isn't the accent.
 - [ ] Text differs from the title; no logo; nothing in the duration corner.
 
 ## Hand-off
-- Accent colour + hero object → the motion graphics (One-Take Portal Motion, `/SKILL.md`): the accent is the through-line colour and should return in the climax and ending worlds.
+- Accent colour → the motion graphics (One-Take Portal Motion, `/SKILL.md`): the accent is the through-line colour and should return in the climax and ending worlds.
 - JPG + source → `upload-publishing`; keep an alternate ready for a CTR test (`analytics-review`).
