@@ -51,7 +51,7 @@ Every film must feel like the first time this kind of motion graphic has ever be
 
 **Order of work**
 1. **Ideate blind.** Do not open `references/` or earlier films while inventing. Start from the narration only: for each sentence, ask *what is the physical truth of this idea?* and *what object or event would make a viewer feel it without words?*
-2. **Three ideas per sequence, keep the strangest.** Write three different visual ideas for every world; drop the first (it is usually the most familiar); keep the one that is most specific to *this* sentence and could not be reused for another topic.
+2. **Three ideas per sequence, keep the clearest original one.** Write three different visual ideas for every world. Keep the one that is original *and* instantly understood as this sentence. Never pick an idea just because it is strange.
 3. **Only after the world sheet is written,** look at the references, and only to check feel (pace, polish, material quality).
 
 **Originality test (run on every world and every transition)**
@@ -71,6 +71,7 @@ Every film must feel like the first time this kind of motion graphic has ever be
 Invent freely in **how** things are shown; never change **what** they are.
 
 - **Real things keep their identity.** A company, product, AI model, country, person or object from the narration stays recognisably itself: same name, real logo, real colours, real role in the story. Do not turn it into another thing (a logo into a creature, a company into a different kind of business, a country into a person) unless the narrator himself makes that comparison.
+- **One step from literal (relevance gate).** Start from the literal subject of the sentence (the actual app, screen, object, company or number), then add **one** creative twist in how it moves, transforms or is staged. Never jump to a far-fetched metaphor or a different setting. A viewer with the sound off must say within one second "this is about X" where X is what the narrator says. If not, the idea is too far: pull it back toward the literal thing.
 - **Show the thing the narrator is talking about, in its real form.** If the subject is a screen, an app, a UI, a test or a document, show *that* (stylised, toy-like, but clearly that thing), not the real-world objects its words mention. Example of the bug to avoid: the narration says "CAPTCHA makes us pick the traffic lights" → show the CAPTCHA grid with traffic-light tiles being picked, **not** a street intersection with real traffic lights. Creativity goes into how the real thing moves and transforms around its meaning, never into replacing it.
 - **Logos are never altered**: no morphing, melting, splitting, recolouring into other colours, animating their inner shapes, or using them as a portal hole. They may move, scale, sit on objects and be carried as whole marks.
 - **Facts stay facts.** Numbers, dates, who did what to whom, cause and effect, and the direction of every relationship (A bought B, not B bought A; up, not down) are shown exactly as the narration says. A metaphor may not add, remove, exaggerate or reverse a fact.
