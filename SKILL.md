@@ -8,13 +8,45 @@ description: Direct and build a "one-take" launch-film motion graphic over a nar
 > **The camera never cuts. Every world is born inside a detail of the last one.**
 > A red ball becomes a field of cubes. A clock face becomes a night sky. One gold dot becomes a gold planet.
 
-This is a *directing system*, not a template. It gives you a grammar (portals, worlds, a travelling character, a colour script) and a toolbox of techniques. Each film should feel invented for its narration. If two videos made with this skill look the same, you used it wrong.
+This is a *style DNA plus an open playground*, not a template. It gives you a grammar (portals, worlds, a travelling character, a colour script) and a toolbox of techniques. Each film should feel invented for its narration. If two videos made with this skill look the same, you used it wrong.
 
 Reference film: `examples/OneTake.tsx` (Japan × AI, 61.7 s, 9 worlds). Watch its contact sheet in `docs/` before starting.
 
 ---
 
-## 0 · The six laws
+## A · The style DNA (this is the only fixed thing)
+
+Before you design anything, you should be able to describe this style in one breath:
+
+> *A single continuous camera journey through flat, bold colour worlds; each world is a tactile toy-like diorama (cubes, pills, coins, dials, particles) that physically acts out one sentence of the narration; a small hero object travels through all of them; transitions are dives into details; real brand logos appear as objects in the world; text is tiny; sound is crisp and physical.*
+
+Signature traits:
+- **Toy-like materiality**: soft shadows, rounded corners, chunky shapes, glass, paper, metal coins. Things feel touchable.
+- **Flat colour worlds, not gradients-on-black**: a whole screen of one confident colour, with one or two accent colours.
+- **Physical metaphors**: share → cubes rise; money → coins fly; competition → chip wall; failure → greyscale; acquisition → a slice carried away.
+- **Scale play**: tiny → huge, huge → tiny. The camera loves extreme zooms.
+- **Precision timing**: events hit the word, not near it.
+- **Wit**: at least one visual joke or surprise per film (the dial reading "1.30s", the AI dots fleeing the red ball).
+
+Reference films it descends from (study, never copy): Opal app launch (glowing outlined pills, score brackets), Gemini 3 (particle numbers, prompt bar, analyzing glow), Raycast iOS (chip walls, dark-red mood), Gojek (big colour swipes, light stage), Claude "MOTION" (cube fields, red ball, bento grid), Apple-style feature promos (chat bubbles, morphing words).
+
+
+## B · Creativity is open
+
+Everything after this section is **inspiration, not instruction**. The DNA above is the only fixed thing; how you express it is your call. Invent worlds, portals, characters and tricks that are not in this file. The lists below show the *range* of what is possible; treat them as sparks. A film that only recombines items from the lists is a weak film.
+
+## C · Never repeat a move
+
+Variety of motion is part of the DNA. Inside one film:
+- **No transition type twice in a row, and no single type more than twice in the film.** Use at least five different kinds of hand-off in a 60 s piece (dive-in, pull-out, shape match, colour flood, fold, shatter, swallow, rotate, match-move, text window, screen-in-screen… or new ones).
+- **Vary every axis of motion between neighbouring worlds:** direction (in / out / left / right / up / down / roll), speed (snap vs. glide), easing (spring overshoot, linear drift, expo snap, bounce), scale (micro → macro, macro → micro), dimension (flat 2D, iso 3D, perspective 3D), material (paper, glass, metal, particles, liquid).
+- **Entrances vary too:** pop, drop with gravity, draw-on stroke, grow from a point, slide with blur, assemble from particles, unfold, roll in, be thrown in. Never enter three groups in a row the same way.
+- **Keep a variety ledger** while building: one line per world listing its transition-in, entrance style, camera move and material. Read it before each new world and pick something not yet used.
+- Across films: never reuse the previous film's signature invention or its hero object.
+
+---
+
+## 0 · The six laws (part of the DNA)
 
 1. **Portal, not cut.** A world ends by diving into one of its own elements. The portal's colour is the next world's background, so the hand-off is invisible. A hard cut is allowed at most once per film, as a deliberate shock.
 2. **Every world owns a colour.** Change the entire background per idea. Light and dark alternate freely. Colours carry meaning (country flags, brand colours, money = gold, danger = red, AI = cobalt/black, nature = green). Never two neighbouring worlds in similar colours.
@@ -60,9 +92,9 @@ Wrap worlds with the `Zoom` / `Cam` hand-offs (section 4). Sync every dive to en
 
 ---
 
-## 2 · Portal grammar (how one world becomes the next)
+## 2 · Portal grammar — examples, invent more
 
-Pick the portal that matches the meaning of the transition. Use at least four different types in a film of 8+ worlds.
+Pick (or invent) the portal that matches the meaning of the transition. See section C: no type twice in a row, at least five kinds per 60 s.
 
 | Portal | What happens | Meaning it carries | Build notes |
 |---|---|---|---|
@@ -83,9 +115,9 @@ Timing: dives 0.45–0.7 s, accelerating in (ease-in), new world settles with ea
 
 ---
 
-## 3 · World techniques toolbox
+## 3 · World techniques — sparks, not recipes
 
-Use, mix and invent. Each entry: *when* → *how*.
+These are examples of the range. Mix them, twist them, or ignore them for something new. Each entry: *when* → *how*.
 
 **Data as objects**
 - **Isometric cube field** — share of a whole (38 %, 1 in 3) → SVG polygons with `iso(i,j,z)`; the character rolls a path; cubes nearest the path rise and recolour; the counter counts risen cubes (exact sync, no fake numbers).
@@ -256,7 +288,7 @@ Animated grain overlay (adds film texture to flat colours):
 
 - A dark stage with cards fading in and out (that is the old style; not here).
 - Kinetic typography doing the storytelling.
-- The same transition twice in a row.
+- The same transition twice in a row, or any motion pattern repeated (see section C).
 - Two things animating for attention at once.
 - Decorative motion unrelated to the narration.
 - Fake data: if you show a number, it is the narrator's number.
@@ -301,25 +333,9 @@ Whenever the narration names a company, product or AI model (ChatGPT, OpenAI, Ge
 
 ---
 
-## 13 · Know the style (the DNA an agent must internalise)
-
-Before you design anything, you should be able to describe this style in one breath:
-
-> *A single continuous camera journey through flat, bold colour worlds; each world is a tactile toy-like diorama (cubes, pills, coins, dials, particles) that physically acts out one sentence of the narration; a small hero object travels through all of them; transitions are dives into details; real brand logos appear as objects in the world; text is tiny; sound is crisp and physical.*
-
-Signature traits:
-- **Toy-like materiality**: soft shadows, rounded corners, chunky shapes, glass, paper, metal coins. Things feel touchable.
-- **Flat colour worlds, not gradients-on-black**: a whole screen of one confident colour, with one or two accent colours.
-- **Physical metaphors**: share → cubes rise; money → coins fly; competition → chip wall; failure → greyscale; acquisition → a slice carried away.
-- **Scale play**: tiny → huge, huge → tiny. The camera loves extreme zooms.
-- **Precision timing**: events hit the word, not near it.
-- **Wit**: at least one visual joke or surprise per film (the dial reading "1.30s", the AI dots fleeing the red ball).
-
-Reference films it descends from (study, never copy): Opal app launch (glowing outlined pills, score brackets), Gemini 3 (particle numbers, prompt bar, analyzing glow), Raycast iOS (chip walls, dark-red mood), Gojek (big colour swipes, light stage), Claude "MOTION" (cube fields, red ball, bento grid), Apple-style feature promos (chat bubbles, morphing words).
-
 ---
 
-## 14 · One signature invention per film (mandatory)
+## 13 · One signature invention per film (mandatory)
 
 Every film must contain **one idea nobody has seen in the previous films**. Before building, write a short pitch:
 
