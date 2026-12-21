@@ -22,7 +22,7 @@ A complete, agent-readable production kit for a Persian-language tech/AI explain
 | [`skills/narration-script`](skills/narration-script/SKILL.md) | Write the Persian narration (with visual beats for the portals) |
 | [`skills/voice-audio-prep`](skills/voice-audio-prep/SKILL.md) | Clean the voice, get word timestamps |
 | [`skills/music-sfx`](skills/music-sfx/SKILL.md) | Music bed and SFX palette |
-| [`skills/thumbnail`](skills/thumbnail/SKILL.md) | Thumbnail design rules |
+| [`skills/thumbnail`](skills/thumbnail/SKILL.md) | Sticker Collage thumbnails: style DNA, layout, real logos, checklist (examples in `examples/thumbnails/`) |
 | [`skills/title-description`](skills/title-description/SKILL.md) | Titles, descriptions, tags |
 | [`skills/upload-publishing`](skills/upload-publishing/SKILL.md) | Private upload → approval → publish |
 | [`skills/analytics-review`](skills/analytics-review/SKILL.md) | Weekly CTR / retention review |

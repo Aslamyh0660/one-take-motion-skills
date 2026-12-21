@@ -40,10 +40,9 @@ Read this before using any skill in `skills/`. It describes the channel the vide
 - The title is clearer than the thumbnail text and never repeats it.
 
 ## Thumbnails
-- Dark background that is a very dark tint of the video's accent colour (never pure black); the thumbnail is monochrome in that accent.
-- **Hero shape on the left** (a bold, rim-lit vector object or squircle icon with a story badge); **text on the right**, two lines: line 1 white, line 2 much bigger in the accent colour with a soft glow.
-- Thumbnail text font: **Changa ExtraBold (800)**, thumbnails only. One punchy sentence split over two lines.
-- Small, **subtle, indirect symbols** tied to the topic (e.g. a rising-sun disc and torii for Japan); the owner credits them for clicks. Keep the style, never copy an older thumbnail's concept.
+- Style: **Sticker Collage**. A bright, flat board colour (chosen per video, never dark, no fixed channel colour) with a fine dot grid; 3–6 rotated die-cut stickers on the left (real brand logos, simple objects, one number); title on the right.
+- Title font: **Changa ExtraBold (800)**, thumbnails only. Line 1 near-black; line 2 (the punchline) bigger, on a solid coloured pill tilted a few degrees.
+- Real logos only, never stand-ins. Every thumbnail invents its own idea; examples exist only to show the style.
 - Full spec: `skills/thumbnail`.
 
 ## Scripts (narration)
@@ -63,7 +62,6 @@ Read this before using any skill in `skills/`. It describes the channel the vide
 ## Motion graphics
 - The channel's motion-graphics style is **One-Take Portal Motion** (see `/SKILL.md` at the repo root): the camera never cuts; each scene is entered through a detail (the *portal*) of the previous one, and each world has its own colour.
 - Shapes, objects, charts and numbers carry the story; on-screen text is only short labels. Kinetic-typography-heavy motion was rejected.
-- The video's **accent colour follows its thumbnail**: it is the through-line colour, and it returns at the climax and the ending.
 - On-screen Persian text inside videos: **Vazirmatn**. Numbers in Latin digits.
 - Soft, flowing, polished; striking but never cluttered.
 
