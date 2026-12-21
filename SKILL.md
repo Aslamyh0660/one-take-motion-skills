@@ -45,6 +45,27 @@ Variety of motion is part of the DNA. Inside one film:
 
 ---
 
+## D · Originality protocol (create, never recombine)
+
+Every film must feel like the first time this kind of motion graphic has ever been made. Mixing shots from the reference clips (or from earlier films) is copying, even when several are combined.
+
+**Order of work**
+1. **Ideate blind.** Do not open `references/` or earlier films while inventing. Start from the narration only: for each sentence, ask *what is the physical truth of this idea?* and *what object or event would make a viewer feel it without words?*
+2. **Three ideas per sequence, keep the strangest.** Write three different visual ideas for every world; drop the first (it is usually the most familiar); keep the one that is most specific to *this* sentence and could not be reused for another topic.
+3. **Only after the world sheet is written,** look at the references, and only to check feel (pace, polish, material quality).
+
+**Originality test (run on every world and every transition)**
+- Name the closest shot you have seen in `references/`, in an earlier film, or in a famous launch video. If the world could be described as "that shot with different labels", throw it away and invent again.
+- Changing colours, labels or logos does not make a copied idea new. The *mechanism* (what moves, why, and how it carries meaning) must be new.
+- Each world must contain at least one thing you have never seen in a motion graphic before (a new metaphor, a new physical behaviour, a new way an object transforms, a new camera relationship).
+- If two worlds in the film could swap places without anyone noticing, at least one of them is generic: rebuild it around its own sentence.
+
+**Motifs that are taken** (they belong to the reference clips; do not use them as they appear there): glowing outlined score pills, a prompt bar that turns into a glowing "thinking" capsule, a ball rolling across a field of cubes, a bento grid of mini-scenes, scrolling walls of chips or tags, numbers assembled from particles, iOS docks and app icons, chat bubbles popping in, a big blurred word with a logo. A motif may appear only if it is transformed so far that the originality test passes.
+
+**Before rendering, write one line per world:** *"New here: …"* naming what is invented in it. A world without a convincing line is rebuilt.
+
+---
+
 ## 1 · The laws (part of the DNA)
 
 1. **Portal, not cut.** A world ends by diving into one of its own elements. The portal's colour is the next world's background, so the hand-off is invisible. A hard cut is allowed at most once per film, as a deliberate shock.
@@ -64,9 +85,9 @@ Variety of motion is part of the DNA. Inside one film:
 
 ### Step 2 · World sheet (fill this table before writing code)
 
-| # | Time | Idea (one line) | Colour | Technique | Stress events (word → visual) | Portal out |
-|---|---|---|---|---|---|---|
-| … | | | | | | | |
+| # | Time | Idea (one line) | Colour | Technique | Stress events (word → visual) | Portal out | New here |
+|---|---|---|---|---|---|---|---|
+| … | | | | | | | | |
 
 Rules for the sheet:
 - Colour column: write the actual hex. Read the column top to bottom — it must feel like a palette journey, not random.
