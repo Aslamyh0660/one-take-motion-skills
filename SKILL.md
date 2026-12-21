@@ -66,6 +66,19 @@ Every film must feel like the first time this kind of motion graphic has ever be
 
 ---
 
+## E · Creativity never changes what things are (fidelity)
+
+Invent freely in **how** things are shown; never change **what** they are.
+
+- **Real things keep their identity.** A company, product, AI model, country, person or object from the narration stays recognisably itself: same name, real logo, real colours, real role in the story. Do not turn it into another thing (a logo into a creature, a company into a different kind of business, a country into a person) unless the narrator himself makes that comparison.
+- **Logos are never altered**: no morphing, melting, splitting, recolouring into other colours, animating their inner shapes, or using them as a portal hole. They may move, scale, sit on objects and be carried as whole marks.
+- **Facts stay facts.** Numbers, dates, who did what to whom, cause and effect, and the direction of every relationship (A bought B, not B bought A; up, not down) are shown exactly as the narration says. A metaphor may not add, remove, exaggerate or reverse a fact.
+- **The meaning of each sentence is preserved.** The visual must make the viewer understand the *same* thing the narrator says, not a funnier or more dramatic version of it. If a metaphor could make a viewer believe something untrue, drop it.
+- **Tone matches the subject.** Serious or sensitive topics (safety, harm, loss, money lost by people) are not turned into jokes.
+- **Metaphor check (one line per world):** *"Shows: … Real thing stays: …"*. If the second half cannot be written honestly, rebuild the world.
+
+---
+
 ## 1 · The laws (part of the DNA)
 
 1. **Portal, not cut.** A world ends by diving into one of its own elements. The portal's colour is the next world's background, so the hand-off is invisible. A hard cut is allowed at most once per film, as a deliberate shock.
