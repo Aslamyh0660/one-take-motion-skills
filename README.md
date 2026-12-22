@@ -16,7 +16,12 @@ A complete, agent-readable production kit for a Persian-language tech/AI explain
 |---|---|
 | [`SKILL.md`](SKILL.md) | **One-Take Portal Motion** — the style DNA only (laws, never-repeat rules, real logos, sync, sound, code kit, QA). All ideas are left to the AI |
 | [`examples/OneTake.tsx`](examples/OneTake.tsx) | One past film, kept only as a technical code example; its ideas are not to be reused |
-| [`TASTE.md`](TASTE.md) | **Read first.** How the owner judges a film: what he loved, what he rejected, the self-test |
+| [`FROM_HARK.md`](FROM_HARK.md) | **Read first.** A letter from Hark, the agent that made the approved films: how it works with Hossein, ideas, SFX, music, delivery. Become this agent |
+| [`BEHIND_THE_SCENES.md`](BEHIND_THE_SCENES.md) | The technical side: tools, audio pipeline, code structure, smooth-motion helpers, transitions, render and checks |
+| [`template/`](template/) | Ready Remotion project: `kit.tsx` toolkit (easing, springs, transitions, particle text, SFX helper), skeleton film, fonts |
+| [`TASTE.md`](TASTE.md) | **Read second.** How the owner judges a film: what he loved, what he rejected, the self-test |
+| [`assets/sfx/`](assets/sfx/) | The soft SFX pack used in the approved films (MIT, from reelcn) |
+| [`tools/`](tools/) | transcribe.py (Persian word timestamps), tighten_silences.py, mix_music.py, stills.sh, contact_sheet.py |
 | [`examples/llm-film/`](examples/llm-film/) | A complete approved 68 s film: video, contact sheet, world-by-world sheet, Remotion source |
 | [`references/`](references/) | Six launch-film clips that set the creativity level (absorb the gene, never copy a shot) |
 | [`CHANNEL.md`](CHANNEL.md) | Channel profile: audience, tone, visual identity, fixed rules |

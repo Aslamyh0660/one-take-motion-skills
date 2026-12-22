@@ -13,7 +13,7 @@ This is a *style DNA*, not a template. It defines the look and feel; the ideas a
 
 ---
 
-> **Before anything else, read `TASTE.md` (how the owner judges a film) and `examples/llm-film/WORLD_SHEET.md` (a complete approved film, world by world), and watch `examples/llm-film/llm-film.mp4`.** The rules below are necessary but not sufficient: films that only follow the rules come out dry and get rejected.
+> **Before anything else, read `FROM_HARK.md` (a letter from the agent who made the approved films: how it works, step by step, including sound and music), `BEHIND_THE_SCENES.md` (the tools and code), then `TASTE.md` (how the owner judges a film) and `examples/llm-film/WORLD_SHEET.md` (a complete approved film, world by world), and watch `examples/llm-film/llm-film.mp4`.** The rules below are necessary but not sufficient: films that only follow the rules come out dry and get rejected.
 
 ## A · The style DNA (this is the only fixed thing)
 
