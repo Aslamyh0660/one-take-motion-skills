@@ -13,6 +13,8 @@ This is a *style DNA*, not a template. It defines the look and feel; the ideas a
 
 ---
 
+> **Before anything else, read `TASTE.md` (how the owner judges a film) and `examples/llm-film/WORLD_SHEET.md` (a complete approved film, world by world), and watch `examples/llm-film/llm-film.mp4`.** The rules below are necessary but not sufficient: films that only follow the rules come out dry and get rejected.
+
 ## A · The style DNA (this is the only fixed thing)
 
 Before you design anything, you should be able to describe this style in one breath:
@@ -36,7 +38,7 @@ Every idea (worlds, objects, portals, metaphors, transitions, number reveals, jo
 
 **The bar:** the energy and inventiveness of the six clips in `references/` and of the reference film `examples/OneTake.tsx` (particle numbers, dives into a detail that becomes a new world, a world playing inside a tile, a prompt bar that bursts into the answer). A film that is plainer than those is a failed film. "Simple but clean" is not acceptable here.
 
-**Minimum quality bar: `examples/OneTake.tsx` (and `docs/preview.jpg`).** Read it world by world before you start. Your film must be at least that rich (worlds that live inside each other, numbers built from particles, dives through details, constant change) but made of **different** ideas and moves. Same ambition, new inventions: never its shots, never its transitions in the same order, never its number treatments.
+**Minimum quality bar: `examples/llm-film/` and `examples/OneTake.tsx` (with `docs/preview.jpg`).** Study them world by world before you start. Your film must be at least that rich (worlds that live inside each other, numbers built from particles, dives through details, constant change) but made of **different** ideas and moves. Same ambition, new inventions: never its shots, never its transitions in the same order, never its number treatments.
 
 ---
 
@@ -131,6 +133,23 @@ Not only "zoom in / zoom out". Use at least five different kinds per minute, nev
 - **Software and apps:** when the narration mentions a product or a specific part of it (e.g. ChatGPT's memory settings, Gemini's canvas, a CAPTCHA challenge, YouTube Studio), **research its current real interface first** (official site, help-center screenshots, press images, recent reviews) and recreate that exact screen: layout, icons, labels, colours, fonts, spacing, states. It should look like the real thing, cleaned up and slightly stylised, not a grey wireframe. A clean real screenshot (cropped, sharpened, placed in the world) is also fine. Animate it the way it really behaves (typing, buttons, toggles, loaders).
 - **People:** when a real person is named (a CEO, a researcher), use a **real photo** of them (official press photo, company page, or Wikimedia Commons with a reuse licence), cut out cleanly and placed into the designed world (frame, sticker, card, screen). No cartoon stand-ins. Log the source in `public/images/SOURCES.md`.
 - **Overall look:** halfway between schematic and real. Designed worlds and motion carry the style; real components (UI, photos, logos, products) carry the truth. Never fully schematic, never raw stock footage.
+
+---
+
+## J · Backgrounds are part of the creativity
+
+- Every world gets **its own background colour** (bright, saturated or light; dark only when the story needs it) and its **own texture** (dots, grid, ruled lines, graph paper, gradient glow, paper grain). Nine worlds, nine backgrounds.
+- The background reacts: it can flood in from an object, crack, fold, scroll, or become part of the next transition.
+
+---
+
+## K · Iterate like a director (mandatory)
+
+A first draft is never the delivery.
+1. Build one world at a time. After each world, render stills every ~2 s (`npx remotion still <Comp> out.png --frame=N --scale=0.25`) and **look at them**.
+2. Fix anything cramped, cut off, overlapping, static, plain or unclear. Expect two or three rounds per world.
+3. When the film is assembled, make a contact sheet of ~24 frames and run the self-test in `TASTE.md`. Score every world 1–5 on: wow moment, clarity (subject understood in 1 s), real things, motion never static, background distinct. **Rebuild every world that scores below 4 on any line.**
+4. Deliver the contact sheet and the scores with the film.
 
 ---
 
