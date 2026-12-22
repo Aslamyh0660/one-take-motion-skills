@@ -16,7 +16,7 @@ A complete, agent-readable production kit for a Persian-language tech/AI explain
 |---|---|
 | [`SKILL.md`](SKILL.md) | **One-Take Portal Motion** — the style DNA only (laws, never-repeat rules, real logos, sync, sound, code kit, QA). All ideas are left to the AI |
 | [`examples/OneTake.tsx`](examples/OneTake.tsx) | One past film, kept only as a technical code example; its ideas are not to be reused |
-| [`references/`](references/) | Six launch-film clips as visual mood examples only (not templates) |
+| [`references/`](references/) | Six launch-film clips that set the creativity level (absorb the gene, never copy a shot) |
 | [`CHANNEL.md`](CHANNEL.md) | Channel profile: audience, tone, visual identity, fixed rules |
 | [`skills/topic-ideas`](skills/topic-ideas/SKILL.md) | Find and score video topics |
 | [`skills/narration-script`](skills/narration-script/SKILL.md) | Write the Persian narration (with visual beats for the portals) |

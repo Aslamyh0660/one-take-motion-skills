@@ -17,22 +17,28 @@ This is a *style DNA*, not a template. It defines the look and feel; the ideas a
 
 Before you design anything, you should be able to describe this style in one breath:
 
-> *A single continuous camera journey through flat, bold colour worlds; each world is a tactile toy-like diorama that physically acts out one sentence of the narration; transitions are dives into details; real brand logos appear as objects in the world; text is tiny; sound is crisp and physical.*
+> *A single continuous camera journey through flat, bold colour worlds; each world is a tactile diorama, halfway between stylised and real (real UI, real photos, real logos inside designed worlds), that physically acts out one sentence of the narration at a fast, TikTok-like rhythm; transitions are dives into details; real brand logos appear as objects in the world; text is tiny; sound is crisp and physical.*
 
 Signature traits:
-- **Toy-like materiality**: soft shadows, rounded corners, chunky shapes, real materials. Things feel touchable.
+- **Tactile materiality**: soft shadows, rounded corners, chunky shapes, real materials, mixed with real components (UI, photos, logos). Things feel touchable.
 - **Flat colour worlds, not gradients-on-black**: a whole screen of one confident colour, with one or two accent colours.
 - **Physical metaphors**: every idea in the narration is acted out by objects, invented for that idea.
 - **Scale play**: tiny → huge, huge → tiny. The camera loves extreme zooms.
 - **Precision timing**: events hit the word, not near it.
 - **Wit**: at least one visual joke or surprise per film.
 
-Visual references: the six clips in `references/` (see its README) are mood examples only: watch them to feel the energy, then invent. 
+Visual references: the six clips in `references/` (see its README) set the level: watch them first to absorb their gene, then invent at that level. 
 
 
-## B · Creativity is open
+## B · Creativity is open, and the bar is high
 
-This file gives **only the style**. Every idea (the worlds, objects, portals, metaphors, transitions, jokes) comes from you, invented fresh for each narration. Nothing here is a menu to pick from. If you find yourself reusing a shot from an earlier film or a reference clip, stop and invent something else.
+Every idea (worlds, objects, portals, metaphors, transitions, number reveals, jokes) is invented fresh for each narration. The banks in sections G and H are **sparks to raise your ambition**, not a menu: remix them, push them further, or beat them.
+
+**The bar:** the energy and inventiveness of the six clips in `references/` and of the reference film `examples/OneTake.tsx` (particle numbers, dives into a detail that becomes a new world, a world playing inside a tile, a prompt bar that bursts into the answer). A film that is plainer than those is a failed film. "Simple but clean" is not acceptable here.
+
+**Minimum quality bar: `examples/OneTake.tsx` (and `docs/preview.jpg`).** Read it world by world before you start. Your film must be at least that rich (worlds that live inside each other, numbers built from particles, dives through details, constant change) but made of **different** ideas and moves. Same ambition, new inventions: never its shots, never its transitions in the same order, never its number treatments.
+
+---
 
 ## C · Never repeat a move
 
@@ -45,24 +51,19 @@ Variety of motion is part of the DNA. Inside one film:
 
 ---
 
-## D · Originality protocol (create, never recombine)
-
-Every film must feel like the first time this kind of motion graphic has ever been made. Mixing shots from the reference clips (or from earlier films) is copying, even when several are combined.
+## D · Originality protocol (take the gene, not the shot)
 
 **Order of work**
-1. **Ideate blind.** Do not open `references/` or earlier films while inventing. Start from the narration only: for each sentence, ask *what is the physical truth of this idea?* and *what object or event would make a viewer feel it without words?*
-2. **Three ideas per sequence, keep the clearest original one.** Write three different visual ideas for every world. Keep the one that is original *and* instantly understood as this sentence. Never pick an idea just because it is strange.
-3. **Only after the world sheet is written,** look at the references, and only to check feel (pace, polish, material quality).
+1. **Absorb the gene first.** Watch every clip in `references/` and the reference film before ideating. Study *why* they feel exciting: speed, density, surprise, the way numbers are built, how a transition hides inside an object, how every second something changes. That energy is the target.
+2. **Then invent from the narration.** For each sentence ask: what is the real thing being talked about, and what spectacular, surprising way can it appear, move and transform?
+3. **Three ideas per sequence, keep the most spectacular that is still instantly clear.** Simple, safe ideas are rejected; far-fetched ideas that change the subject are rejected too (section E).
 
-**Originality test (run on every world and every transition)**
-- Name the closest shot you have seen in `references/`, in an earlier film, or in a famous launch video. If the world could be described as "that shot with different labels", throw it away and invent again.
-- Changing colours, labels or logos does not make a copied idea new. The *mechanism* (what moves, why, and how it carries meaning) must be new.
-- Each world must contain at least one thing you have never seen in a motion graphic before (a new metaphor, a new physical behaviour, a new way an object transforms, a new camera relationship).
-- If two worlds in the film could swap places without anyone noticing, at least one of them is generic: rebuild it around its own sentence.
+**Originality test (every world and transition)**
+- It must not be a specific shot from the references with new labels. Same *level* of craft: yes. Same *shot*: no.
+- Each world contains at least one thing that makes a viewer go "whoa": a new transformation, a clever reveal, an unexpected camera move, a number built in a way they have not seen.
+- If two worlds could swap places unnoticed, at least one is generic: rebuild it.
 
-**Motifs that are taken** (they belong to the reference clips; do not use them as they appear there): glowing outlined score pills, a prompt bar that turns into a glowing "thinking" capsule, a ball rolling across a field of cubes, a bento grid of mini-scenes, scrolling walls of chips or tags, numbers assembled from particles, iOS docks and app icons, chat bubbles popping in, a big blurred word with a logo. A motif may appear only if it is transformed so far that the originality test passes.
-
-**Before rendering, write one line per world:** *"New here: …"* naming what is invented in it. A world without a convincing line is rebuilt.
+**Before rendering, write one line per world:** *"Wow moment: …"*. A world without a real wow moment is rebuilt.
 
 ---
 
@@ -72,12 +73,64 @@ Invent freely in **how** things are shown; never change **what** they are.
 
 - **Real things keep their identity.** A company, product, AI model, country, person or object from the narration stays recognisably itself: same name, real logo, real colours, real role in the story. Do not turn it into another thing (a logo into a creature, a company into a different kind of business, a country into a person) unless the narrator himself makes that comparison.
 - **One step from literal (relevance gate).** Start from the literal subject of the sentence (the actual app, screen, object, company or number), then add **one** creative twist in how it moves, transforms or is staged. Never jump to a far-fetched metaphor or a different setting. A viewer with the sound off must say within one second "this is about X" where X is what the narrator says. If not, the idea is too far: pull it back toward the literal thing.
-- **Show the thing the narrator is talking about, in its real form.** If the subject is a screen, an app, a UI, a test or a document, show *that* (stylised, toy-like, but clearly that thing), not the real-world objects its words mention. Example of the bug to avoid: the narration says "CAPTCHA makes us pick the traffic lights" → show the CAPTCHA grid with traffic-light tiles being picked, **not** a street intersection with real traffic lights. Creativity goes into how the real thing moves and transforms around its meaning, never into replacing it.
+- **Show the thing the narrator is talking about, in its real form.** If the subject is a screen, an app, a UI, a test or a document, show *that* (its real interface, semi-real, clearly that thing), not the real-world objects its words mention. Example of the bug to avoid: the narration says "CAPTCHA makes us pick the traffic lights" → show the CAPTCHA grid with traffic-light tiles being picked, **not** a street intersection with real traffic lights. Creativity goes into how the real thing moves and transforms around its meaning, never into replacing it.
 - **Logos are never altered**: no morphing, melting, splitting, recolouring into other colours, animating their inner shapes, or using them as a portal hole. They may move, scale, sit on objects and be carried as whole marks.
 - **Facts stay facts.** Numbers, dates, who did what to whom, cause and effect, and the direction of every relationship (A bought B, not B bought A; up, not down) are shown exactly as the narration says. A metaphor may not add, remove, exaggerate or reverse a fact.
 - **The meaning of each sentence is preserved.** The visual must make the viewer understand the *same* thing the narrator says, not a funnier or more dramatic version of it. If a metaphor could make a viewer believe something untrue, drop it.
 - **Tone matches the subject.** Serious or sensitive topics (safety, harm, loss, money lost by people) are not turned into jokes.
 - **Metaphor check (one line per world):** *"Shows: … Real thing stays: …"*. If the second half cannot be written honestly, rebuild the world.
+
+---
+
+## F · Rhythm: fast, dense, alive
+
+- Short-form energy (TikTok / Reels launch-film pace): a visible **event every 0.5–1.5 s** (something enters, transforms, counts, snaps, flips). Never 3 s of a static composition.
+- Layer three speeds: the main action, a secondary reaction (things that respond to it), and constant micro-motion (drift, shimmer, parallax, grain).
+- Use timing contrast: snap (4–6 frames) → hold (a beat) → glide. Speed ramps on camera moves.
+- Hit the voice: stress words land on frames; pauses become holds; lists become rhythmic beats (one item per beat).
+
+---
+
+## G · Numbers: a different spectacle every time
+
+Every number in the narration is a hero moment, and **no two numbers in a film are revealed the same way**. Sparks (invent beyond them):
+- assembled from thousands of tiny dots/particles that fly in and settle into the digits, then shimmer;
+- built from the objects it counts (coins stacking into "$64.6B", users forming "13%", chips forming "38%");
+- a mechanical odometer / split-flap board that rattles to the value;
+- poured as liquid into digit-shaped glass, or filled like a progress bar inside the glyph;
+- drawn by a light trail, laser-engraved, or stamped with an impact;
+- a huge number the camera flies *through* (into the hole of a 0 or the dot of a %), which becomes the next world;
+- counted by the scene itself (cubes rising, ticks lighting, steps of a chart) with the counter tied to it;
+- a number that physically compares: two numbers on a seesaw, or one crushing the other.
+Always: exact value, Latin digits, unit and label clear, readable for at least 1 s after it lands.
+
+---
+
+## H · Transitions: many kinds, all spectacular
+
+Not only "zoom in / zoom out". Use at least five different kinds per minute, never the same twice in a row. Sparks:
+- dive into a detail that becomes the next world (a dot, a screen, a letter, a button);
+- pull-out where the old world turns out to be a tile, a screen or a reflection inside the new one;
+- shape match-cut (a circle becomes a coin becomes a planet, same position and size);
+- colour flood / ink spread from an object;
+- whip-pan with motion blur into the next world on the same canvas;
+- mask reveal through text, a logo silhouette or a UI window;
+- fold, unfold, page-turn, card-flip of the whole world;
+- shatter into tiles / pixels that rearrange into the next scene;
+- liquid or metaball morph between two objects;
+- camera roll / gravity flip so the floor becomes a wall;
+- an object thrown across frame that "carries" the camera to the next world;
+- a UI action (click, swipe, send, scroll) that physically opens the next scene;
+- rack focus / depth-of-field shift between foreground and background worlds;
+- speed-ramped glitch or time-rewind for twists.
+
+---
+
+## I · Real software, real people (semi-real, never schematic)
+
+- **Software and apps:** when the narration mentions a product or a specific part of it (e.g. ChatGPT's memory settings, Gemini's canvas, a CAPTCHA challenge, YouTube Studio), **research its current real interface first** (official site, help-center screenshots, press images, recent reviews) and recreate that exact screen: layout, icons, labels, colours, fonts, spacing, states. It should look like the real thing, cleaned up and slightly stylised, not a grey wireframe. A clean real screenshot (cropped, sharpened, placed in the world) is also fine. Animate it the way it really behaves (typing, buttons, toggles, loaders).
+- **People:** when a real person is named (a CEO, a researcher), use a **real photo** of them (official press photo, company page, or Wikimedia Commons with a reuse licence), cut out cleanly and placed into the designed world (frame, sticker, card, screen). No cartoon stand-ins. Log the source in `public/images/SOURCES.md`.
+- **Overall look:** halfway between schematic and real. Designed worlds and motion carry the style; real components (UI, photos, logos, products) carry the truth. Never fully schematic, never raw stock footage.
 
 ---
 
@@ -100,7 +153,7 @@ Invent freely in **how** things are shown; never change **what** they are.
 
 ### Step 2 · World sheet (fill this table before writing code)
 
-| # | Time | Idea (one line) | Colour | Technique | Stress events (word → visual) | Portal out | New here |
+| # | Time | Idea (one line) | Colour | Technique | Stress events (word → visual) | Portal out | Wow moment |
 |---|---|---|---|---|---|---|---|
 | … | | | | | | | | |
 
@@ -260,6 +313,8 @@ Animated grain overlay (adds film texture to flat colours):
 
 - A dark stage with cards fading in and out (that is the old style; not here).
 - Kinetic typography doing the storytelling.
+- Plain, safe ideas; slow pacing; only zoom-in/zoom-out transitions; numbers shown as plain text.
+- Schematic grey wireframes in place of a real app's interface; cartoon stand-ins for real people.
 - The same transition twice in a row, or any motion pattern repeated (see section C).
 - Two things animating for attention at once.
 - Decorative motion unrelated to the narration.
