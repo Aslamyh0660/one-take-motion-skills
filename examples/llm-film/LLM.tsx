@@ -615,7 +615,7 @@ export const LLMFilm: React.FC = () => {
   else if (t < 56.6) v = <Tiles t={t} at={56.1} a={<W8 t={t} />} b={<W9 t={t} />} />;
   else v = <W9 t={t} />;
 
-  const S = (at: number, n: string, vol = 0.3) => <Sequence from={F(at)} durationInFrames={F(2.5)} layout="none"><Audio src={staticFile(`reelcn/sfx/${n}.mp3`)} volume={vol} /></Sequence>;
+  const S = (at: number, n: string, vol = 0.3) => <Sequence from={F(at)} durationInFrames={F(2.5)} layout="none"><Audio src={staticFile(`sfx/${n}.mp3`)} volume={vol} /></Sequence>;
   return (
     <AbsoluteFill style={{background: '#FFF'}}>
       {v}
