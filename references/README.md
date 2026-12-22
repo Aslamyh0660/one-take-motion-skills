@@ -1,6 +1,6 @@
 # Visual references (mood only)
 
-Six short launch-film clips Hossein picked as **visual examples of the feeling** this style should have. They are not templates. Do not open them while inventing ideas (see the Originality protocol in `/SKILL.md`, section D); look at them only afterwards, to check pace and polish. Never copy a shot, layout, motif or sequence from them, and never combine several of them into a film.
+Six short launch-film clips Hossein picked as **visual examples of the feeling** this style should have. Watch them first to absorb their gene: speed, density, inventive transitions, spectacular number reveals. That is the level every film must reach. Then invent your own ideas from the narration (see `/SKILL.md`, sections B and D): take the level, never a specific shot or sequence, and never stitch several of them into a film.
 
 | File | What to notice |
 |---|---|
